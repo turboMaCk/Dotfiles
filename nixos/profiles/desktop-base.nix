@@ -11,7 +11,6 @@
     flameshot # screeshots
     obs-studio
     gthumb # image viewer
-    peek # screen recorder
 
     # Themes
     xcursor-themes

@@ -18,6 +18,8 @@
     rofi
     dunst # notifications
 
+    peek # screen recorder
+
     kdePackages.dolphin
     kdePackages.qtsvg
     kdePackages.dolphin-plugins
