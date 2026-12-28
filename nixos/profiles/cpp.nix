@@ -9,6 +9,6 @@
     gf
     valgrind
     clang-tools
-    jetbrains.clion
+    clion
   ];
 }
