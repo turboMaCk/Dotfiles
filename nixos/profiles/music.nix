@@ -1,9 +1,9 @@
 { config, pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
+    pipewire.jack
+    qpwgraph
     renoise
-    qjackctl
-    jack2
     # ardour
 
     # DSP plugins
@@ -36,8 +36,6 @@
     guitarix
     gxplugins-lv2
   ];
-
-  services.pipewire.jack.enable = true;
 
   environment.variables = {
     DSSI_PATH   = "$HOME/.dssi:$HOME/.nix-profile/lib/dssi:/run/current-system/sw/lib/dssi";
